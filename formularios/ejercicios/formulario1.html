@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 1 | Retroalimentación</title>
+    <link rel="stylesheet" href="../formularios.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>Formulario de retroalimentación</h1>
+        <p>Ayúdanos a mejorar nuestro sitio web.</p>
+        <a href="../formularios.html" class="volver">← Regresar a los ejercicios</a>
+    </header>
+
+    <main class="contenedor">
+
+        <h2>Comparte tu opinión</h2>
+
+        <p class="introduccion">
+            Llena el siguiente formulario para compartir tu nombre
+            y ayudarnos a mejorar la experiencia de nuestro sitio.
+        </p>
+
+        <form class="formulario" method="post" action="#">
+
+            <!-- Campos ocultos: contienen información que no se muestra -->
+            <input type="hidden" name="destinatario" value="administracion">
+            <input type="hidden" name="asunto" value="Formulario de retroalimentación">
+            <input type="hidden" name="redirigir" value="formularios.html">
+
+            <!-- Campo de texto -->
+            <p>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre"
+                       size="25" maxlength="30"
+                       placeholder="Escribe tu nombre">
+            </p>
+
+            <!-- Botones -->
+            <p class="botones">
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+            </p>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Jade Jiménez Reyes | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+
+</body>
+</html>

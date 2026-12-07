@@ -1,0 +1,538 @@
+
+/* =========================================
+   QUIZ DE PERSONALIDAD MBTI
+   Proyecto: Página personal
+   ========================================= */
+
+
+/* 1. CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f4f1f8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+/* 2. ENCABEZADO */
+
+.encabezado {
+    background-color: #445177;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 5px solid #313052;
+}
+
+.encabezado h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.encabezado p {
+    font-size: 17px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    color: #ffffff;
+    border: 1px solid #9a9fcb;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.volver:hover {
+    background-color: #9a9fcb;
+    color: #313052;
+}
+
+
+/* 3. CONTENEDOR PRINCIPAL */
+
+.contenedor {
+    width: 90%;
+    max-width: 850px;
+    min-height: 550px;
+    margin: 40px auto;
+    padding: 10px;
+}
+
+
+/* 4. TARJETAS */
+
+.tarjeta {
+    background-color: #ffffff;
+    padding: 35px;
+    border: 2px solid #9a9fcb;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000012;
+    margin-bottom: 30px;
+}
+
+.tarjeta h2 {
+    color: #444677;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.tarjeta p {
+    margin-bottom: 18px;
+}
+
+
+/* 5. CAMPOS DEL PARTICIPANTE */
+
+.grupo-campo {
+    margin: 22px 0;
+}
+
+.grupo-campo label {
+    display: block;
+    color: #444677;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Campos de texto y selección */
+
+.grupo-campo input:not([type="checkbox"]):not([type="range"]),
+.grupo-campo select,
+.grupo-campo textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #9a9fcb;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+}
+
+.grupo-campo input:focus,
+.grupo-campo select:focus,
+.grupo-campo textarea:focus {
+    outline: 2px solid #8A78B5;
+    border-color: #445177;
+}
+
+/* Campo de selección de fecha */
+
+.grupo-campo input[type="date"] {
+    cursor: pointer;
+}
+
+/* Campo de rango */
+
+.grupo-campo input[type="range"] {
+    width: 100%;
+    accent-color: #445177;
+    cursor: pointer;
+}
+
+.texto-rango {
+    color: #555555;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+#nivel-equipo-valor {
+    color: #445177;
+    font-weight: bold;
+}
+
+
+/* 6. AGRUPACIÓN DE DATOS */
+
+.grupo-datos,
+.grupo-consentimiento {
+    border: 1px solid #9a9fcb;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 25px 0;
+}
+
+.grupo-datos legend,
+.grupo-consentimiento legend {
+    color: #444677;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.grupo-consentimiento p {
+    font-size: 14px;
+    color: #555555;
+}
+
+/* Checkbox de consentimiento */
+
+.grupo-consentimiento input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #445177;
+    margin-right: 7px;
+    cursor: pointer;
+}
+
+.grupo-consentimiento label {
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+
+/* 7. INFORMACIÓN DEL MODELO */
+
+.informacion-modelo {
+    background-color: #EDF1F8;
+    border: 1px solid #9a9fcb;
+    border-radius: 7px;
+    padding: 15px;
+    margin: 25px 0;
+}
+
+.informacion-modelo summary {
+    color: #445177;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contenido-modelo {
+    padding-top: 15px;
+}
+
+.contenido-modelo p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+
+/* 8. NOTAS INFORMATIVAS */
+
+.nota {
+    background-color: #EDF1F8;
+    border-left: 4px solid #8A78B5;
+    padding: 14px;
+    border-radius: 5px;
+    font-size: 13px;
+    color: #555555;
+    margin: 20px 0;
+}
+
+
+/* 9. BOTONES GENERALES */
+
+button {
+    background-color: #445177;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover:not(:disabled) {
+    background-color: #8A78B5;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background-color: #b9b9c5;
+    cursor: not-allowed;
+}
+
+
+/* 10. INFORMACIÓN DEL PROGRESO */
+
+.informacion-progreso {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #444677;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Elemento HTML5 progress */
+
+.progreso {
+    display: block;
+    width: 100%;
+    height: 14px;
+    margin-bottom: 35px;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+/* Fondo de la barra */
+
+.progreso::-webkit-progress-bar {
+    background-color: #e4e1ed;
+    border-radius: 20px;
+}
+
+/* Parte completada */
+
+.progreso::-webkit-progress-value {
+    background-color: #8A78B5;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.progreso::-moz-progress-bar {
+    background-color: #8A78B5;
+    border-radius: 20px;
+}
+
+
+/* 11. PREGUNTAS */
+
+.contenido-pregunta {
+    margin-bottom: 30px;
+}
+
+.contenido-pregunta h2 {
+    font-size: 23px;
+    color: #444677;
+    line-height: 1.5;
+}
+
+.instruccion {
+    color: #777777;
+    font-size: 14px;
+}
+
+
+/* 12. OPCIONES DE RESPUESTA */
+
+.respuestas {
+    border: none;
+    margin-bottom: 30px;
+}
+
+.respuestas legend {
+    color: #445177;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+#opciones-respuesta {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+}
+
+.opcion-respuesta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    text-align: center;
+    color: #555555;
+    font-size: 12px;
+}
+
+.opcion-respuesta input {
+    appearance: none;
+    width: 38px;
+    height: 38px;
+    border: 2px solid #9a9fcb;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.opcion-respuesta input:hover {
+    border-color: #445177;
+    background-color: #EDF1F8;
+}
+
+.opcion-respuesta input:checked {
+    background-color: #445177;
+    border: 7px solid #c9c3df;
+    box-shadow: 0 0 0 2px #445177;
+}
+
+.opcion-respuesta input:focus-visible {
+    outline: 3px solid #8A78B5;
+    outline-offset: 4px;
+}
+
+
+/* 13. RESULTADOS */
+
+.resultado-personalidad {
+    background-color: #EDF1F8;
+    border: 2px solid #9a9fcb;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+#tipo-personalidad {
+    display: block;
+    color: #445177;
+    font-size: 55px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+#nombre-personalidad {
+    color: #8A78B5;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+#descripcion-personalidad {
+    line-height: 1.7;
+}
+
+
+/* 14. DETALLE DE PREFERENCIAS */
+
+#detalle-preferencias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.preferencia {
+    background-color: #f4f1f8;
+    border: 1px solid #9a9fcb;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.preferencia h4 {
+    color: #444677;
+    margin-bottom: 5px;
+}
+
+.preferencia p {
+    font-size: 14px;
+    margin: 0 0 10px;
+}
+
+/* Elemento HTML5 meter */
+
+.preferencia meter {
+    width: 100%;
+    height: 16px;
+    accent-color: #445177;
+}
+
+
+/* 15. RESUMEN DE PUNTUACIONES */
+
+.resumen-puntuacion {
+    background-color: #EDF1F8;
+    border-left: 4px solid #445177;
+    padding: 18px;
+    border-radius: 6px;
+    margin: 25px 0;
+}
+
+.resumen-puntuacion h3 {
+    color: #444677;
+    margin-bottom: 10px;
+}
+
+#total-respuestas {
+    color: #445177;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+
+/* 16. NAVEGACIÓN */
+
+.navegacion {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid #e5e2ed;
+    padding-top: 22px;
+}
+
+
+/* 17. PIE DE PÁGINA */
+
+.pie-pagina {
+    background-color: #445177;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+.pie-pagina p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+
+/* 18. DISEÑO RESPONSIVO */
+
+@media screen and (max-width: 600px) {
+
+    .encabezado h1 {
+        font-size: 27px;
+    }
+
+    .contenedor {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .tarjeta {
+        padding: 20px;
+    }
+
+    #opciones-respuesta {
+        gap: 5px;
+    }
+
+    .opcion-respuesta {
+        font-size: 10px;
+    }
+
+    .opcion-respuesta input {
+        width: 30px;
+        height: 30px;
+    }
+
+    #detalle-preferencias {
+        grid-template-columns: 1fr;
+    }
+
+    #tipo-personalidad {
+        font-size: 42px;
+    }
+
+    .navegacion button {
+        padding: 10px 14px;
+    }
+
+}

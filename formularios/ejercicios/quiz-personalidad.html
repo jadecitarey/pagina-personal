@@ -1,0 +1,600 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz de personalidad | Jade Reyes</title>
+
+    <!-- Hoja de estilos del quiz -->
+    <link rel="stylesheet" href="quiz-personalidad.css">
+
+    <!-- Archivo JavaScript -->
+    <script src="quiz-personalidad.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <h1>Descubre tu personalidad</h1>
+
+        <p>
+            Conoce tus preferencias mediante un cuestionario
+            inspirado en las 16 personalidades del modelo MBTI.
+        </p>
+
+        <a href="../formularios.html" class="volver">
+            ← Regresar a los ejercicios
+        </a>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor">
+
+        <!-- PRESENTACIÓN DEL QUIZ -->
+        <section id="pantalla-inicio" class="tarjeta">
+
+            <h2>¡Bienvenido al quiz de personalidad!</h2>
+
+            <p>
+                Responde 32 preguntas sobre tus preferencias,
+                tu forma de relacionarte, tomar decisiones,
+                aprender y organizar tus actividades.
+            </p>
+
+            <p>
+                No existen respuestas correctas o incorrectas.
+                Selecciona la opción que mejor represente tu manera
+                habitual de actuar.
+            </p>
+
+
+            <!-- FUNDAMENTACIÓN DEL CUESTIONARIO -->
+            <details class="informacion-modelo">
+
+                <summary>Conoce las cuatro dimensiones del modelo</summary>
+
+                
+                <!-- FUNDAMENTACIÓN TEÓRICA -->
+
+                <section class="informacion-teorica">
+
+                    <h2>Fundamentación teórica</h2>
+
+                    <p>
+                        El modelo de los 16 tipos de personalidad se basa
+                        en la teoría de las preferencias psicológicas asociada
+                        con el indicador Myers-Briggs Type Indicator (MBTI).
+                        Propone cuatro parejas de preferencias relacionadas
+                        con la energía, la percepción de información,
+                        la toma de decisiones y la organización.
+                        (Myers &amp; Briggs Foundation, s. f.).
+                    </p>
+
+                    <h3>Las cuatro dimensiones</h3>
+
+                    <ul>
+                    <li>
+                            <strong>Extraversión (E) e Introversión (I):</strong>
+                            preferencias relacionadas con la interacción social
+                            y la reflexión individual.
+                        
+
+                    <li>
+                            <strong>Sensación (S) e Intuición (N):</strong>
+                            distintas maneras de recopilar e interpretar información.
+                        </li>
+
+                        <li>
+                            <strong>Pensamiento (T) y Sentimiento (F):</strong>
+                            preferencias relacionadas con los criterios utilizados
+                            al tomar decisiones.
+                        </li>
+
+                        <li>
+                            <strong>Juicio (J) y Percepción (P):</strong>
+                            preferencias relacionadas con la planificación
+                            y la flexibilidad.
+                        </li>
+                    </ul>
+
+                    <h3>Los 16 tipos de personalidad</h3>
+
+                    <p>
+                        16Personalities agrupa los tipos de personalidad
+                        en cuatro categorías generales:
+                    </p>
+
+                    <ul>
+                        <li><strong>Analistas:</strong> INTJ, INTP, ENTJ y ENTP.</li>
+                        <li><strong>Diplomáticos:</strong> INFJ, INFP, ENFJ y ENFP.</li>
+                        <li><strong>Centinelas:</strong> ISTJ, ISFJ, ESTJ y ESFJ.</li>
+                        <li><strong>Exploradores:</strong> ISTP, ISFP, ESTP y ESFP.</li>
+                    </ul>
+
+                    <p>
+                        (16Personalities, s. f.).
+                    </p>
+
+                    <h3>Metodología del cuestionario</h3>
+
+                    <p>
+                        Este cuestionario académico contiene 32 afirmaciones,
+                        distribuidas en cuatro dimensiones con ocho preguntas
+                        cada una. Utiliza una escala de siete opciones de respuesta,
+                        desde totalmente de acuerdo hasta totalmente en desacuerdo.
+                    </p>
+
+                    <p>
+                        Las respuestas se procesan mediante JavaScript para
+                        obtener una preferencia en cada dimensión y generar
+                        un código de cuatro letras.
+                    </p>
+
+                    <p class="nota">
+                        Este cuestionario es una herramienta académica
+                        de autoconocimiento inspirada en el modelo MBTI.
+                        No es una evaluación oficial ni un diagnóstico psicológico.
+                    </p>
+
+                </section>
+
+
+                <!-- REFERENCIAS APA -->
+
+                <section class="referencias">
+
+                    <h2>Referencias bibliográficas</h2>
+
+                    <p>
+                        Myers &amp; Briggs Foundation. (s. f.).
+                        <em>The 16 MBTI® personality types</em>.
+                        <a href="https://www.myersbriggs.org/my-mbti-personality-type/the-16-mbti-personality-types/"
+                        target="_blank" rel="noopener noreferrer">
+                            https://www.myersbriggs.org/my-mbti-personality-type/the-16-mbti-personality-types/
+                        </a>
+                    </p>
+
+                    <p>
+                        16Personalities. (s. f.).
+                        <em>Tipos de personalidad</em>.
+                        <a href="https://www.16personalities.com/es/descripcion-de-los-tipos"
+                        target="_blank" rel="noopener noreferrer">
+                            https://www.16personalities.com/es/descripcion-de-los-tipos
+                        </a>
+                    </p>
+
+                </section>
+
+
+            </details>
+
+
+            <!-- DATOS DEL PARTICIPANTE -->
+            <fieldset class="grupo-datos">
+
+                <legend>Datos del participante</legend>
+
+
+                <!-- CONTROL 1: TEXT -->
+                <div class="grupo-campo">
+
+                    <label for="nombre-participante">
+                        Nombre del participante:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre-participante"
+                        name="nombre"
+                        placeholder="Escribe tu nombre"
+                        minlength="2"
+                        maxlength="50"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CONTROL 2: EMAIL -->
+                <div class="grupo-campo">
+
+                    <label for="correo-participante">
+                        Correo electrónico (opcional):
+                    </label>
+
+                    <input
+                        type="email"
+                        id="correo-participante"
+                        name="correo"
+                        placeholder="ejemplo@correo.com"
+                        autocomplete="email"
+                    >
+
+                </div>
+
+
+                <!-- CONTROL 3: NUMBER -->
+                <div class="grupo-campo">
+
+                    <label for="edad-participante">
+                        Edad (opcional):
+                    </label>
+
+                    <input
+                        type="number"
+                        id="edad-participante"
+                        name="edad"
+                        min="12"
+                        max="100"
+                        placeholder="Ejemplo: 20"
+                    >
+
+                </div>
+
+
+                <!-- CONTROL 4: SELECT -->
+                <div class="grupo-campo">
+
+                    <label for="nivel-educativo">
+                        Nivel educativo:
+                    </label>
+
+                    <select id="nivel-educativo" name="nivel-educativo">
+
+                        <option value="">Selecciona una opción</option>
+
+                        <option value="secundaria">Secundaria</option>
+
+                        <option value="bachillerato">Bachillerato</option>
+
+                        <option value="universidad">Universidad</option>
+
+                        <option value="posgrado">Posgrado</option>
+
+                        <option value="otro">Otro</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- CONTROL 5: DATE -->
+                <div class="grupo-campo">
+
+                    <label for="fecha-cuestionario">
+                        Fecha de realización:
+                    </label>
+
+                    <input
+                        type="date"
+                        id="fecha-cuestionario"
+                        name="fecha"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CONTROL 6: DATALIST -->
+                <div class="grupo-campo">
+
+                    <label for="interes-participante">
+                        ¿Qué actividad te interesa más? (opcional):
+                    </label>
+
+                    <input
+                        type="text"
+                        id="interes-participante"
+                        name="interes"
+                        list="lista-intereses"
+                        placeholder="Escribe o selecciona un interés"
+                    >
+
+                    <datalist id="lista-intereses">
+
+                        <option value="Tecnología">
+
+                        <option value="Arte y creatividad">
+
+                        <option value="Ciencia e investigación">
+
+                        <option value="Deportes">
+
+                        <option value="Lectura">
+
+                        <option value="Trabajo en equipo">
+
+                        <option value="Emprendimiento">
+
+                    </datalist>
+
+                </div>
+
+
+                <!-- CONTROL 7: RANGE -->
+                <div class="grupo-campo">
+
+                    <label for="nivel-equipo">
+                        ¿Qué tan cómodo te sientes trabajando en equipo?
+                    </label>
+
+                    <input
+                        type="range"
+                        id="nivel-equipo"
+                        name="nivel-equipo"
+                        min="1"
+                        max="10"
+                        value="5"
+                    >
+
+                    <p class="texto-rango">
+                        Nivel seleccionado:
+                        <output id="nivel-equipo-valor" for="nivel-equipo">5</output>
+                        de 10
+                    </p>
+
+                </div>
+
+            </fieldset>
+
+
+            <!-- CONSENTIMIENTO INFORMADO -->
+            <fieldset class="grupo-consentimiento">
+
+                <legend>Consentimiento informado</legend>
+
+                <p>
+                    Este cuestionario es una actividad académica de
+                    autoconocimiento. Tus respuestas se procesan
+                    localmente en el navegador y no se envían a un servidor
+                    ni se almacenan de manera permanente.
+                </p>
+
+                <p>
+                    El resultado es orientativo, no constituye una evaluación
+                    oficial MBTI ni un diagnóstico psicológico.
+                </p>
+
+
+                <!-- CONTROL 8: CHECKBOX -->
+                <div class="grupo-campo">
+
+                    <label for="consentimiento">
+
+                        <input
+                            type="checkbox"
+                            id="consentimiento"
+                            name="consentimiento"
+                            required
+                        >
+
+                        He leído la información y acepto participar
+                        voluntariamente en este cuestionario.
+
+                    </label>
+
+                </div>
+
+            </fieldset>
+
+
+            <p class="nota">
+                La participación es voluntaria. No existen respuestas
+                correctas o incorrectas.
+            </p>
+
+
+            <button type="button" id="btn-comenzar">
+                Comenzar cuestionario
+            </button>
+
+        </section>
+
+
+
+        <!-- PANTALLA DE PREGUNTAS -->
+        <section id="pantalla-quiz" class="tarjeta" hidden>
+
+            <!-- PROGRESO -->
+            <div class="informacion-progreso">
+
+                <span id="numero-pregunta">
+                    Pregunta 1 de 32
+                </span>
+
+                <span id="porcentaje-progreso">
+                    0%
+                </span>
+
+            </div>
+
+
+            <!-- CONTROL 9: PROGRESS -->
+            <progress
+                id="progreso"
+                class="progreso"
+                value="0"
+                max="32"
+            >
+                0 de 32
+            </progress>
+
+
+            <!-- PREGUNTA ACTUAL -->
+            <div class="contenido-pregunta">
+
+                <h2 id="texto-pregunta">
+                    Aquí aparecerá la pregunta.
+                </h2>
+
+                <p class="instruccion">
+                    Indica qué tanto estás de acuerdo con esta afirmación.
+                </p>
+
+            </div>
+
+
+            <!-- OPCIONES DE RESPUESTA -->
+            <fieldset class="respuestas">
+
+                <legend>
+                    Selecciona una respuesta:
+                </legend>
+
+                <div id="opciones-respuesta">
+
+                    <!-- JavaScript generará las siete opciones -->
+
+                </div>
+
+            </fieldset>
+
+
+            <!-- NAVEGACIÓN -->
+            <div class="navegacion">
+
+                <button
+                    type="button"
+                    id="btn-anterior"
+                    disabled
+                >
+                    Anterior
+                </button>
+
+                <button
+                    type="button"
+                    id="btn-siguiente"
+                    disabled
+                >
+                    Siguiente
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PANTALLA DE RESULTADOS -->
+        <section id="pantalla-resultado" class="tarjeta" hidden>
+
+            <h2>¡Tu resultado está listo!</h2>
+
+            <p id="saludo-resultado">
+                Este es tu resultado de personalidad.
+            </p>
+
+
+            <!-- RESULTADO PRINCIPAL -->
+            <div class="resultado-personalidad">
+
+                <span id="tipo-personalidad">
+                    XXXX
+                </span>
+
+                <h3 id="nombre-personalidad">
+                    Nombre de tu personalidad
+                </h3>
+
+                <p id="descripcion-personalidad">
+                    Aquí aparecerá la descripción de tu resultado.
+                </p>
+
+            </div>
+
+
+            <!-- PREFERENCIAS OBTENIDAS -->
+            <h3>Tus cuatro preferencias</h3>
+
+            <p>
+                Consulta los resultados de cada dimensión para conocer
+                las preferencias que obtuviste.
+            </p>
+
+
+            <div id="detalle-preferencias">
+
+                <!-- JavaScript generará las cuatro dimensiones,
+                     sus puntuaciones y sus elementos meter -->
+
+            </div>
+
+
+            <!-- CONTROL 10: OUTPUT -->
+            <div class="resumen-puntuacion">
+
+                <h3>Resumen de puntuación</h3>
+
+                <p>
+                    Total de respuestas registradas:
+
+                    <output id="total-respuestas">
+                        0
+                    </output>
+
+                    de 32.
+                </p>
+
+            </div>
+
+
+            <!-- CONTROL 11: TEXTAREA -->
+            <div class="grupo-campo">
+
+                <label for="comentario-participante">
+                    Comparte tu experiencia (opcional):
+                </label>
+
+                <textarea
+                    id="comentario-participante"
+                    name="comentario"
+                    rows="4"
+                    maxlength="300"
+                    placeholder="¿Qué opinas de tu resultado?"
+                ></textarea>
+
+            </div>
+
+
+            <p class="nota">
+                Recuerda: este resultado es orientativo.
+                Las preferencias de personalidad no definen
+                por completo quién eres.
+            </p>
+
+
+            <button type="button" id="btn-reiniciar">
+                Volver a evaluar
+            </button>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie-pagina">
+
+        <p>
+            © 2026 Jade Jiménez Reyes |
+            Ingeniería en Sistemas Computacionales
+        </p>
+
+        <p>
+            Proyecto académico de Desarrollo de Aplicaciones Web.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

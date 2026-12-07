@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 3 | Nuevos tipos HTML5</title>
+    <link rel="stylesheet" href="../formularios.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>Nuevos tipos de input en HTML5</h1>
+        <p>Conoce y prueba los diferentes controles de HTML5.</p>
+        <a href="../formularios.html" class="volver">← Regresar a los ejercicios</a>
+    </header>
+
+    <main class="contenedor">
+
+        <h2>Demostración de nuevos controles</h2>
+
+        <p class="introduccion">
+            Este formulario demuestra los nuevos tipos de input de HTML5
+            y los atributos placeholder, required y autofocus.
+        </p>
+
+        <form class="formulario" method="post" action="#">
+
+            <!-- Selector de color -->
+            <p>
+                <label for="color">Color:</label>
+                <input type="color" id="color" name="color" autofocus>
+                <small>Código hexadecimal, por ejemplo #ADD8E6.</small>
+            </p>
+
+            <!-- Fecha -->
+            <p>
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" name="fecha">
+            </p>
+
+            <!-- Fecha y hora -->
+            <p>
+                <label for="datetime">Hora y fecha:</label>
+                <input type="datetime" id="datetime" name="datetime">
+                <small>Formato de fecha y hora.</small>
+            </p>
+
+            <!-- Fecha y hora local -->
+            <p>
+                <label for="datetime-local">Fecha y hora local:</label>
+                <input type="datetime-local" id="datetime-local"
+                       name="datetime-local">
+            </p>
+
+            <!-- Correo electrónico -->
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="nombre@dominio.com" required>
+            </p>
+
+            <!-- Mes -->
+            <p>
+                <label for="mes">Mes:</label>
+                <input type="month" id="mes" name="mes">
+            </p>
+
+            <!-- Número -->
+            <p>
+                <label for="numero">Número:</label>
+                <input type="number" id="numero" name="numero"
+                       min="0" max="7" step="1" value="4">
+                <small>Escribe un número entre 0 y 7.</small>
+            </p>
+
+            <!-- Rango -->
+            <p>
+                <label for="rango">Rango:</label>
+                0
+                <input type="range" id="rango" name="rango"
+                       min="0" max="20" value="10">
+                20
+            </p>
+
+            <!-- Búsqueda -->
+            <p>
+                <label for="busqueda">Búsqueda:</label>
+                <input type="search" id="busqueda" name="busqueda"
+                       placeholder="Consulta de búsqueda">
+            </p>
+
+            <!-- Teléfono -->
+            <p>
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono"
+                       placeholder="(###) ###-####"
+                       pattern="\(\d{3}\) +\d{3}-\d{4}"
+                       required>
+                <small>Formato: (123) 456-7890.</small>
+            </p>
+
+            <!-- Hora -->
+            <p>
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" name="hora">
+            </p>
+
+            <!-- URL -->
+            <p>
+                <label for="url">URL:</label>
+                <input type="url" id="url" name="url"
+                       placeholder="https://www.ejemplo.com">
+            </p>
+
+            <!-- Semana -->
+            <p>
+                <label for="semana">Semana:</label>
+                <input type="week" id="semana" name="semana">
+            </p>
+
+            <!-- Botones -->
+            <p class="botones">
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+            </p>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Jade Jiménez Reyes | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+
+</body>
+</html>

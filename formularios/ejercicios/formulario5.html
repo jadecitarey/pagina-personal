@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 5 | Registro</title>
+    <link rel="stylesheet" href="../formularios.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>Formulario de Registro</h1>
+        <p>Registra tus datos y comparte un poco sobre ti.</p>
+        <a href="../formularios.html" class="volver">← Regresar a los ejercicios</a>
+    </header>
+
+    <main class="contenedor">
+
+        <h2>¡Crea tu registro!</h2>
+
+        <p class="introduccion">
+            Completa tus datos para realizar tu registro.
+            La encuesta sobre tu año universitario es opcional.
+        </p>
+
+        <form class="formulario" method="post" action="#" autocomplete="on">
+
+            <!-- Nombre -->
+            <p>
+                <label for="nombre">Nombre de usuario:</label>
+                <input type="text" id="nombre" name="nombre"
+                       placeholder="Ingresa tu nombre" required autofocus>
+            </p>
+
+            <!-- Apellido -->
+            <p>
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido"
+                       placeholder="Ingresa tu apellido" required>
+            </p>
+
+            <!-- Correo -->
+            <p>
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo"
+                       placeholder="nombre@dominio.com" required>
+            </p>
+
+            <!-- Contraseña -->
+            <p>
+                <label for="contrasena">Contraseña:</label>
+                <input type="password" id="contrasena" name="contrasena"
+                       placeholder="Ingresa tu contraseña" required>
+            </p>
+
+            <!-- Sexo -->
+            <p>
+                <label for="sexo">Sexo:</label>
+                <select id="sexo" name="sexo">
+                    <option value="">No especificar</option>
+                    <option value="femenino">Femenino</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="otro">Otro</option>
+                </select>
+            </p>
+
+            <!-- País -->
+            <p>
+                <label for="pais">País:</label>
+                <input type="text" id="pais" name="pais"
+                       placeholder="Ingresa tu país">
+            </p>
+
+            <!-- Fotografía -->
+            <p>
+                <label for="foto">Subir tu foto:</label>
+                <input type="file" id="foto" name="foto" accept="image/*">
+            </p>
+
+            <!-- Comentarios -->
+            <p>
+                <label for="comentarios">Cuéntanos más sobre ti:</label>
+                <textarea id="comentarios" name="comentarios"
+                          rows="5" placeholder="Cuéntanos algo sobre ti..."></textarea>
+            </p>
+
+            <!-- Conocimientos de HTML5 -->
+            <p>
+                <label for="conocimientos">¿Cuánto sabes de HTML5?</label>
+                <input type="range" id="conocimientos"
+                       name="conocimientos" min="0" max="100" value="50">
+            </p>
+
+            <!-- Encuesta opcional -->
+            <details class="encuesta">
+                <summary>Encuesta opcional: ¿En qué año de universidad estás?</summary>
+
+                <p>
+                    <label for="anio">Selecciona tu año universitario:</label>
+
+                    <select id="anio" name="anio">
+                        <option value="">Selecciona una opción</option>
+                        <option value="primero">Primer año</option>
+                        <option value="segundo">Segundo año</option>
+                        <option value="tercero">Tercer año</option>
+                        <option value="cuarto">Cuarto año</option>
+                        <option value="quinto">Quinto año o más</option>
+                    </select>
+                </p>
+            </details>
+
+            <!-- Suscripción -->
+            <p>
+                <strong>¿Deseas suscribirte a nuestro boletín?</strong>
+            </p>
+
+            <div class="opciones">
+                <label>
+                    <input type="radio" name="boletin" value="si">
+                    Sí
+                </label>
+
+                <label>
+                    <input type="radio" name="boletin" value="no">
+                    No
+                </label>
+            </div>
+
+            <!-- Frecuencia -->
+            <p>
+                <label for="frecuencia">¿Cada cuántos días deseas recibirlo?</label>
+                <input type="number" id="frecuencia" name="frecuencia"
+                       min="1" max="30" value="7">
+            </p>
+
+            <!-- Términos -->
+            <p>
+                <label class="terminos">
+                    <input type="checkbox" name="terminos" value="aceptado" required>
+                    He leído los términos y condiciones de uso.
+                </label>
+            </p>
+
+            <!-- Botones -->
+            <p class="botones">
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Cancelar">
+            </p>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Jade Jiménez Reyes | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+
+</body>
+</html>

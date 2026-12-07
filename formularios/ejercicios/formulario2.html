@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 2 | Retroalimentación</title>
+    <link rel="stylesheet" href="../formularios.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>Formulario de retroalimentación</h1>
+        <p>Queremos conocer tu opinión sobre nuestro sitio.</p>
+        <a href="../formularios.html" class="volver">← Regresar a los ejercicios</a>
+    </header>
+
+    <main class="contenedor">
+
+        <h2>Comparte tu experiencia</h2>
+
+        <p class="introduccion">
+            Llena este formulario para ayudarnos a mejorar nuestro sitio.
+        </p>
+
+        <form class="formulario" method="post" action="#">
+
+            <!-- Campos ocultos -->
+            <input type="hidden" name="destinatario" value="administracion">
+            <input type="hidden" name="asunto" value="Formulario de retroalimentación">
+            <input type="hidden" name="redirigir" value="formularios.html">
+
+            <!-- Nombre -->
+            <p>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre"
+                       size="25" placeholder="Escribe tu nombre">
+            </p>
+
+            <!-- Comentario -->
+            <p>
+                <label for="comentario">Comentario:</label>
+                <textarea id="comentario" name="comentario"
+                          rows="4" cols="36">Escribe aquí tus comentarios.</textarea>
+            </p>
+
+            <!-- Campo de contraseña, como aparece en el ejemplo del profesor -->
+            <p>
+                <label for="email">E-mail:</label>
+                <input type="password" id="email" name="email"
+                       size="25" placeholder="Escribe tu correo">
+            </p>
+
+            <!-- Casillas de verificación -->
+            <p>
+                <strong>Cosas que te gustaron:</strong>
+            </p>
+
+            <div class="opciones">
+                <label>
+                    <input type="checkbox" name="cosasgustaron" value="Diseno">
+                    Diseño del sitio
+                </label>
+
+                <label>
+                    <input type="checkbox" name="cosasgustaron" value="Vinculos">
+                    Vínculos
+                </label>
+
+                <label>
+                    <input type="checkbox" name="cosasgustaron" value="Facilidad">
+                    Facilidad de uso
+                </label>
+
+                <label>
+                    <input type="checkbox" name="cosasgustaron" value="Imagenes">
+                    Imágenes
+                </label>
+
+                <label>
+                    <input type="checkbox" name="cosasgustaron" value="Codigo">
+                    Código fuente
+                </label>
+            </div>
+
+            <!-- Botones de opción -->
+            <p>
+                <strong>¿Cómo llegaste a nuestro sitio?</strong>
+            </p>
+
+            <div class="opciones">
+                <label>
+                    <input type="radio" name="comositio"
+                           value="motor busqueda" checked>
+                    Motor de búsqueda
+                </label>
+
+                <label>
+                    <input type="radio" name="comositio" value="vinculo">
+                    Vínculos desde otro sitio
+                </label>
+
+                <label>
+                    <input type="radio" name="comositio" value="formulario.com">
+                    Sitio web
+                </label>
+
+                <label>
+                    <input type="radio" name="comositio" value="libro">
+                    Referencia en un libro
+                </label>
+
+                <label>
+                    <input type="radio" name="comositio" value="otro">
+                    Otro
+                </label>
+            </div>
+
+            <!-- Lista desplegable -->
+            <p>
+                <label for="calificacion">Califica nuestro sitio:</label>
+
+                <select id="calificacion" name="calificacion">
+                    <option selected>Sorprendente</option>
+                    <option>10</option>
+                    <option>9</option>
+                    <option>8</option>
+                    <option>7</option>
+                    <option>6</option>
+                    <option>5</option>
+                    <option>4</option>
+                    <option>3</option>
+                    <option>2</option>
+                    <option>1</option>
+                    <option>Malo</option>
+                </select>
+            </p>
+
+            <!-- Botones -->
+            <p class="botones">
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+            </p>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Jade Jiménez Reyes | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+
+</body>
+</html>

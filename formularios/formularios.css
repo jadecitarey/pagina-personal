@@ -1,0 +1,352 @@
+/*-------------------------------- Formulario 1: retroalimentación------------------------------------------ */
+
+/* ESTILOS GENERALES */
+
+body {
+    background-color: #f4f1f8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    margin: 0;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    background-color: #445177;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 4px solid #313052;
+}
+
+.encabezado h1 {
+    font-size: 36px;
+    margin: 10px;
+}
+
+.encabezado p {
+    font-size: 17px;
+}
+
+/* ENLACE PARA REGRESAR */
+
+.volver {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    color: white;
+    border: 1px solid #9a9fcb;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.volver:hover {
+    background-color: #9a9fcb;
+    color: #313052;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenedor {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.contenedor h2 {
+    color: #444677;
+    border-bottom: 2px solid #9a9fcb;
+    padding-bottom: 10px;
+}
+
+.introduccion {
+    line-height: 1.6;
+}
+
+/* TARJETAS */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    border: 2px solid #9a9fcb;
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 3px 8px #00000015;
+}
+
+.tarjeta:hover {
+    border-color: #445177;
+    transform: translateY(-3px);
+    transition: 0.2s;
+}
+
+.numero {
+    display: inline-block;
+    background-color: #445177;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.tarjeta h3 {
+    color: #444677;
+    margin-top: 15px;
+}
+
+.tarjeta p {
+    line-height: 1.6;
+}
+
+.tarjeta a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #445177;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.tarjeta a:hover {
+    color: #8A78B5;
+    text-decoration: underline;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #445177;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* DISEÑO RESPONSIVO */
+
+@media screen and (max-width: 768px) {
+
+    .encabezado h1 {
+        font-size: 27px;
+    }
+
+    .contenedor {
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+/* Estilos para los formularios de los ejercicios */
+
+.formulario {
+    background-color: #ffffff;
+    border: 2px solid #9a9fcb;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 650px;
+    margin: 25px auto;
+    box-shadow: 0 3px 8px #00000015;
+}
+
+.formulario p {
+    margin-bottom: 20px;
+}
+
+.formulario label {
+    display: block;
+    color: #444677;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #9a9fcb;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.formulario input[type="submit"],
+.formulario input[type="reset"] {
+    background-color: #445177;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.formulario input[type="submit"]:hover,
+.formulario input[type="reset"]:hover {
+    background-color: #8A78B5;
+}
+
+.botones {
+    text-align: center;
+}
+
+
+
+
+
+
+/* Formulario 2: opciones y comentarios */
+
+.formulario textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 10px;
+    border: 1px solid #9a9fcb;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    resize: vertical;
+}
+
+.formulario select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #9a9fcb;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.opciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    margin: 15px 0 25px;
+}
+
+.opciones label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: normal;
+    color: #333333;
+}
+
+.opciones input {
+    accent-color: #445177;
+}
+
+
+
+
+
+
+
+/* Formulario 3: nuevos tipos de input HTML5 */
+
+.formulario input[type="date"],
+.formulario input[type="datetime"],
+.formulario input[type="datetime-local"],
+.formulario input[type="month"],
+.formulario input[type="number"],
+.formulario input[type="search"],
+.formulario input[type="tel"],
+.formulario input[type="time"],
+.formulario input[type="url"],
+.formulario input[type="week"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #9a9fcb;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+.formulario input[type="color"] {
+    width: 80px;
+    height: 45px;
+    border: 1px solid #9a9fcb;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.formulario input[type="range"] {
+    accent-color: #445177;
+    vertical-align: middle;
+}
+
+.formulario small {
+    display: block;
+    color: #666666;
+    margin-top: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Formulario 5: registro y encuesta */
+
+.formulario input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #9a9fcb;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+.formulario .encuesta {
+    background-color: #EDF1F8;
+    border: 1px solid #9a9fcb;
+    border-radius: 7px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.formulario .encuesta summary {
+    color: #445177;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario .encuesta p {
+    margin-top: 20px;
+}
+
+.formulario input[type="range"] {
+    width: 100%;
+    accent-color: #445177;
+}
+
+.formulario .terminos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}

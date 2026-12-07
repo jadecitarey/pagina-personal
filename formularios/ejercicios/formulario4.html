@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 4 | Autocomplete y Datalist</title>
+    <link rel="stylesheet" href="../formularios.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>Autocomplete y Datalist</h1>
+        <p>Conoce las sugerencias automáticas de HTML5.</p>
+        <a href="../formularios.html" class="volver">← Regresar a los ejercicios</a>
+    </header>
+
+    <main class="contenedor">
+
+        <h2>Demo de autocomplete y datalist</h2>
+
+        <p class="introduccion">
+            Este formulario demuestra el atributo autocomplete
+            y el elemento datalist de HTML5.
+        </p>
+
+        <!-- Activar autocomplete -->
+        <form class="formulario" method="post" action="#" autocomplete="on">
+
+            <!-- Primer nombre -->
+            <p>
+                <label for="primernombre">Primer nombre:</label>
+                <input type="text" id="primernombre"
+                       name="primernombre"
+                       placeholder="Primer nombre">
+            </p>
+
+            <!-- Apellido -->
+            <p>
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido"
+                       name="apellido"
+                       placeholder="Apellido">
+            </p>
+
+            <!-- Email -->
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       name="email"
+                       placeholder="nombre@dominio.com">
+            </p>
+
+            <!-- Mes de nacimiento con datalist -->
+            <p>
+                <label for="listatexto">Mes de nacimiento:</label>
+
+                <input type="text" id="listatexto"
+                       name="mes"
+                       placeholder="Selecciona un mes"
+                       list="meses">
+
+                <!-- Lista de sugerencias -->
+                <datalist id="meses">
+                    <option value="Enero">
+                    <option value="Febrero">
+                    <option value="Marzo">
+                    <option value="Abril">
+                    <option value="Mayo">
+                    <option value="Junio">
+                    <option value="Julio">
+                    <option value="Agosto">
+                    <option value="Septiembre">
+                    <option value="Octubre">
+                    <option value="Noviembre">
+                    <option value="Diciembre">
+                </datalist>
+            </p>
+
+            <!-- Botones -->
+            <p class="botones">
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+            </p>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Jade Jiménez Reyes | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+
+</body>
+</html>
