@@ -1,0 +1,426 @@
+/* Estilos generales de la página */
+
+body
+{
+    background-color: #f4f1f8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    margin: 20px;
+}
+
+/* Título principal */
+
+h1
+{
+    color: #ffffff;
+    background-color: #445177;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #313052;
+}
+
+/* Encabezados secundarios */
+
+h2
+{
+    color: #444677;
+    border-bottom: 2px solid #9a9fcb;
+    padding: 10px;
+}
+
+/* Encabezados terciarios */
+
+h3
+{
+    color: #5b6091;
+}
+
+/* Párrafos */
+
+p
+{
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Enlaces */
+
+a
+{
+    color: #445377;
+    text-decoration: none;
+}
+
+/* Fotografía personal */
+
+.foto-perfil
+{
+    float: left;
+    margin: 10px 20px 15px 0;
+    padding: 5px;
+    border: 2px solid #344D79;
+}
+/* Limpiar el flujo de los elementos flotantes */
+
+hr
+{
+    clear: both;
+}
+
+/* Tabla del portafolio */
+
+.tabla-proyectos
+{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #ffffff;
+}
+
+/* Encabezados de la tabla */
+
+.tabla-proyectos th
+{
+    background-color: #344D79;
+    color: white;
+    padding: 12px;
+    border: 1px solid #344D79;
+}
+
+/* Celdas de la tabla */
+
+.tabla-proyectos td
+{
+    padding: 12px;
+    border: 1px solid #9AAAC5;
+}
+
+/* Filas de la tabla */
+
+.tabla-proyectos tbody tr
+{
+    background-color: #EDF1F8;
+}
+
+/* Imágenes de los proyectos */
+
+.imagen-proyecto
+{
+    width: 300px;
+    height: 200px;
+    margin: 10px;
+    padding: 5px;
+    border: 2px solid #344D79;
+}
+
+
+/* Contenedores de evidencias */
+
+.proyecto
+{
+    float: left;
+    width: 45%;
+    margin: 10px;
+    padding: 10px;
+    background-color: #EDF1F8;
+    border: 2px solid #9a9fcb;
+}
+
+
+/* Menú de navegación */
+
+.menu
+{
+    background-color: #445177;
+    padding: 10px;
+    border: 2px solid #313052;
+}
+
+/* Lista del menú */
+
+.menu ul
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+
+    /* Evitar los estilos generales de las listas */
+    background-color: transparent;
+    border-left: none;
+}
+
+/* Elementos de la lista */
+
+.menu ul li
+{
+    display: inline-block;
+    margin: 5px;
+}
+
+/* Enlaces del menú */
+
+.menu ul li a
+{
+    display: block;
+    color: white;
+    padding: 10px;
+    border: 1px solid #9a9fcb;
+    text-decoration: none;
+}
+
+/* Efecto al pasar el cursor */
+
+.menu ul li a:hover
+{
+    background-color: #9a9fcb;
+    color: #313052;
+}
+
+
+/* Estilos para las listas */
+
+ul, ol
+{
+    padding: 15px 35px;
+    margin: 15px 0;
+    background-color: #EDF1F8;
+    border-left: 4px solid #445177;
+}
+
+/* Elementos de las listas */
+
+ul li, ol li
+{
+    padding: 5px;
+    margin: 5px;
+}
+
+/* Efecto al pasar el cursor sobre los enlaces */
+
+a:hover
+{
+    color: #8A78B5;
+    text-decoration: underline;
+}
+
+
+/* Mejorar la visibilidad de los enlaces del menú */
+
+nav a
+{
+    color: #344D79;
+    font-weight: bold;
+}
+
+/* Efecto al pasar el cursor */
+
+nav a:hover
+{
+    color: #ffffff;
+    background-color: #445177;
+}
+
+
+
+/* Formulario de contacto */
+
+form
+{
+    background-color: #EDF1F8;
+    padding: 20px;
+    margin: 20px 0;
+    border: 2px solid #9a9fcb;
+}
+
+/* Título del formulario */
+
+fieldset
+{
+    border: 2px solid #344D79;
+    padding: 20px;
+}
+
+/* Leyenda del formulario */
+
+legend
+{
+    color: #445177;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+/* Etiquetas */
+
+label
+{
+    color: #344D79;
+    font-weight: bold;
+}
+
+/* Campos de texto */
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea
+{
+    padding: 10px;
+    border: 1px solid #9a9fcb;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Área de mensaje */
+
+textarea
+{
+    width: 90%;
+    max-width: 500px;
+}
+
+/* Efecto al seleccionar un campo */
+
+input:focus,
+textarea:focus,
+select:focus
+{
+    outline: 2px solid #445177;
+}
+
+/* Botones del formulario */
+
+input[type="submit"],
+input[type="reset"]
+{
+    background-color: #445177;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid #313052;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+
+/* Efecto al pasar el cursor por los botones */
+
+input[type="submit"]:hover,
+input[type="reset"]:hover
+{
+    background-color: #9a9fcb;
+    color: #313052;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Adaptación para tabletas y celulares */
+
+@media screen and (max-width: 768px)
+{
+    /* Ajustar el espacio de la página */
+
+    body
+    {
+        margin: 10px;
+    }
+
+    /* Adaptar el título principal */
+
+    h1
+    {
+        font-size: 24px;
+        padding: 15px;
+    }
+
+    /* Adaptar la fotografía personal */
+
+    .foto-perfil
+    {
+        float: none;
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 10px auto;
+    }
+
+    /* Organizar los proyectos en una columna */
+
+    .proyecto
+    {
+        float: none;
+        width: auto;
+        margin: 10px 0;
+    }
+
+    /* Adaptar las imágenes de los proyectos */
+
+    .imagen-proyecto
+    {
+        max-width: 100%;
+        height: auto;
+        margin: 5px 0;
+    }
+
+    /* Adaptar el menú */
+
+    nav
+    {
+        text-align: center;
+    }
+
+    /* Ajustar el tamaño de los textos */
+
+    p
+    {
+        font-size: 15px;
+    }
+
+    .menu ul li
+    {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .menu ul li a
+    {
+        text-align: center;
+    }
+    /* Adaptar el formulario a dispositivos pequeños */
+
+    form
+    {
+        padding: 10px;
+    }
+
+    fieldset
+    {
+        padding: 10px;
+    }
+
+    textarea
+    {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
